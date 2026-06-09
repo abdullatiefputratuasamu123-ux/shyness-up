@@ -1,0 +1,28 @@
+# Folders
+vendor/
+node_modules/
+.git/
+storage/
+tests/
+database/factories/
+database/seeders/
+public/storage/
+public/build/
+public/assets/images/
+.vercel/
+.gemini/
+
+# Files
+*.zip
+*.rar
+*.7z
+*.mp4
+*.mov
+*.wav
+*.mp3
+*.log
+.env
+.env.backup
+composer.lock
+package-lock.json
+yarn.lock
